@@ -1,6 +1,6 @@
 In which places to change app version:
 
-1. app/proc_msg.pas
+1. app/proc_version.pas
 
 2. setup/cuda_ver.sh
 
